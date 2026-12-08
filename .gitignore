@@ -1,0 +1,18 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+app/config/database.local.php
+
+# User-uploaded files and runtime data
+public/uploads/*
+!public/uploads/**/
+!public/uploads/**/.htaccess
+storage/*
+!storage/.htaccess
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

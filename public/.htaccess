@@ -1,0 +1,6 @@
+Options -Indexes
+
+# Legacy standalone endpoint is not part of the MVC application.
+<Files "edit.php">
+    Require all denied
+</Files>
